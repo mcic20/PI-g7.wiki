@@ -1,4 +1,3 @@
-# Specifikacija softverskih zahtjeva za Softver za evidenciju provedbe modela praćenja na kolegiju Programsko inženjerstvo
 ## 2. OPĆENITI OPIS
 ### 2.1 Perspektiva proizvoda
 Evaluation Manager može biti samostalni sustav, tj. nema potrebe da bude dio nekog većeg sustava. Zahtjevi su specificirani prema procesu evaluacije studenata i zbog toga je ovo samostalno rješenje. Trenutno postoji sličan sustav s tom funkcijom, no taj sustav nije samo za jedan kolegij i ima više funkcija od samo evaluacije studenata. Ovo softversko rješenje nije zamjena za taj sustav, nego samo alat koji će omogućiti profesorima lakšu evaluaciju studenata. Ovo softversko rješenje sadržavati će klijentsku aplikaciju kojom će se korisnik služiti. Zbog unosa studenata u sustav, te unosa njihovih bodova od strane više profesora, potrebno je spremati podatke i za to je potrebna interakcija sa DBMS.   
